@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mercadito_UTM", "Mercadito_UTM\Mercadito_UTM.csproj", "{AD7E0CC2-CE58-5891-934A-4B1493D9E4FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD7E0CC2-CE58-5891-934A-4B1493D9E4FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD7E0CC2-CE58-5891-934A-4B1493D9E4FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD7E0CC2-CE58-5891-934A-4B1493D9E4FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD7E0CC2-CE58-5891-934A-4B1493D9E4FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A80CBEB2-6243-42C9-95FD-574858111974}
+	EndGlobalSection
+EndGlobal
